@@ -88,8 +88,7 @@ function pageHead({ title, description, path, extraLd = '', extraCss = '' }) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ${HEAD_VERIFICATION}
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-G39VWLZ05D"></script>
-<script src="/js/gtag.js"></script>
+<script src="/js/gtag.js?v=20261228-host-guard"></script>
 <title>${esc(title)}</title>
 <link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(title)}">
@@ -194,6 +193,7 @@ function footer() {
   <div class="wrap footer-bottom">
     <span>&copy; 2026 Vellum Institute. All rights reserved. · <a href="/privacy/">Privacy</a></span>
     <span>Every course capped at fifteen students. Applications reviewed on a rolling basis.</span>
+    <p class="footer-mailing">Independent learning resources: <a href="https://corelooppress.com/">Core Loop Press</a> (books on AI and innovation) · <a href="https://lexiconlabs.store/">Lexicon Labs</a> (educational books).</p>
     ${FOOTER_MAILING}
   </div>
 </footer>

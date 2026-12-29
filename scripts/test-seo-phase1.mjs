@@ -35,7 +35,7 @@ for (const [path, page] of Object.entries(pages)) {
   const html = read(page.file);
   assert.match(html, new RegExp(`<title>${page.title}</title>`), `${path} title`);
   assert.match(html, /<meta name="description" content="[^"]+"/, `${path} description`);
-  assert.match(html, /googletagmanager\.com\/gtag\/js\?id=G-G39VWLZ05D/, `${path} gtag src`);
+  assert.doesNotMatch(html, /googletagmanager\.com\/gtag\/js\?id=G-G39VWLZ05D/, `${path} must load GA only via guard`);
   assert.match(html, /\/js\/gtag\.js/, `${path} gtag config`);
   assert.doesNotMatch(html, /G-W4TVNVLX3X/, `${path} retired GA4 id`);
   if (path !== '/offer/') {
