@@ -3,3 +3,20 @@
 .brand .brand-word{color:#0D2B4E;}
 .brand .brand-mark{object-fit:contain;flex-shrink:0;}
 .footer-brand-mark{color:#F6F4EF;}
+
+/* Owner-approved follow-up: a modestly larger header, restrained footer. */
+.brand{gap:10px;}
+.brand .brand-word{font-size:19px;}
+.brand .brand-mark{width:38px;height:38px;}
+footer .footer-top{border-bottom:0;padding-bottom:36px;}
+@media(max-width:640px){
+  .brand .brand-word{font-size:16px;}
+  .brand .brand-mark{width:34px;height:34px;}
+}
+@media(max-width:350px){
+  .brand{gap:7px;}
+  .brand .brand-word{font-size:14px;}
+  .brand .brand-mark{width:32px;height:32px;}
+  .nav-cta{gap:10px;}
+  .nav-cta .btn-primary{padding-left:10px;padding-right:10px;}
+}

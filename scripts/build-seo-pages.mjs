@@ -126,7 +126,7 @@ function chrome(currentPath) {
 <header class="site-nav" id="siteNav">
   <div class="nav-inner">
     <a class="brand" href="/">
-      <img class="brand-mark" src="/brand/b3/vellum-mark-color.svg" alt="" aria-hidden="true" width="30" height="30">
+      <img class="brand-mark" src="/brand/b3/vellum-mark-color.svg" alt="" aria-hidden="true" width="38" height="38">
       <span class="brand-word">Vellum Institute</span>
     </a>
     <nav class="nav-links">
@@ -194,7 +194,6 @@ function footer() {
       </ul>
     </div>
   </div>
-  <div class="wrap footer-word"><span>VELLUM INSTITUTE</span></div>
   <div class="wrap footer-bottom">
     <span>&copy; 2026 Vellum Institute. All rights reserved. · <a href="/privacy/">Privacy</a></span>
     ${FOOTER_MAILING}
