@@ -43,9 +43,9 @@ const paths = readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/vellu
 for (const match of paths) {
   if (!match[1].endsWith('/')) continue;
   const html=readFileSync(join('.',match[1],'index.html'),'utf8');
-  assert.match(html,/Independent learning resources:/);
-  assert.match(html,/href="https:\/\/corelooppress\.com\//);
-  assert.match(html,/href="https:\/\/lexiconlabs\.store\//);
+  assert.doesNotMatch(html,/Independent learning resources:/);
+  assert.doesNotMatch(html,/href="https:\/\/corelooppress\.com\//);
+  assert.doesNotMatch(html,/href="https:\/\/lexiconlabs\.store\//);
   assert.doesNotMatch(html,/src="https:\/\/www\.googletagmanager\.com\/gtag\/js/);
   checks++;
 }

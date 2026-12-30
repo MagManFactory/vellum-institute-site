@@ -193,7 +193,6 @@ function footer() {
   <div class="wrap footer-bottom">
     <span>&copy; 2026 Vellum Institute. All rights reserved. · <a href="/privacy/">Privacy</a></span>
     <span>Every course capped at fifteen students. Applications reviewed on a rolling basis.</span>
-    <p class="footer-mailing">Independent learning resources: <a href="https://corelooppress.com/">Core Loop Press</a> (books on AI and innovation) · <a href="https://lexiconlabs.store/">Lexicon Labs</a> (educational books).</p>
     ${FOOTER_MAILING}
   </div>
 </footer>
