@@ -1,0 +1,8 @@
+/* Eight shared top-level links, including the admissions resource collection. */
+@media(min-width:1141px){
+  .site-nav .nav-links {gap:clamp(13px,1.35vw,23px);min-width:0}
+  .site-nav .nav-inner {gap:clamp(12px,1.3vw,20px)}
+  .site-nav .nav-links a {font-size:clamp(10px,.82vw,12px);letter-spacing:.035em}
+}
+.site-nav .nav-links a[aria-current="page"],.site-nav .nav-links a[aria-current="location"],.site-nav .mobile-menu a[aria-current="page"],.site-nav .mobile-menu a[aria-current="location"] {font-weight:700;color:var(--ink,#12202e)}
+.site-nav .mobile-menu.open {max-height:calc(100dvh - var(--nav-h,82px));overflow-y:auto;overscroll-behavior:contain}

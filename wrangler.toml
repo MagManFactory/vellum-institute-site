@@ -1,5 +1,20 @@
-# Cloudflare Pages project config for local `wrangler pages dev`.
-# Secrets stay in the Pages dashboard or .dev.vars — never in this file.
+# Reviewed: preserve tracked static output and existing downloaded POLL_KV.
+# No secret values; RELEASE_NOTIFICATIONS_RATE_SECRET must be encrypted in production.
 name = "vellum-institute-site"
-compatibility_date = "2026-01-15"
 pages_build_output_dir = "."
+compatibility_date = "2026-01-15"
+
+[[kv_namespaces]]
+binding = "POLL_KV"
+id = "b238d07b18f24e3ca86619641737af78"
+
+# Production override includes the preexisting KV because bindings are
+# non-inheritable when environment-level bindings are overridden.
+[[env.production.kv_namespaces]]
+binding = "POLL_KV"
+id = "b238d07b18f24e3ca86619641737af78"
+
+[[env.production.d1_databases]]
+binding = "RELEASE_NOTIFICATIONS_DB"
+database_name = "vellum-admissions-release-2028"
+database_id = "099ccb07-22f6-4824-adc4-c8e99d54d126"
