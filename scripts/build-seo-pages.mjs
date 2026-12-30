@@ -192,7 +192,6 @@ function footer() {
   <div class="wrap footer-word"><span>VELLUM INSTITUTE</span></div>
   <div class="wrap footer-bottom">
     <span>&copy; 2026 Vellum Institute. All rights reserved. · <a href="/privacy/">Privacy</a></span>
-    <span>Every course capped at fifteen students. Applications reviewed on a rolling basis.</span>
     ${FOOTER_MAILING}
   </div>
 </footer>

@@ -44,6 +44,7 @@ for (const match of paths) {
   if (!match[1].endsWith('/')) continue;
   const html=readFileSync(join('.',match[1],'index.html'),'utf8');
   assert.doesNotMatch(html,/Independent learning resources:/);
+  assert.doesNotMatch(html,/Every course capped at fifteen students\. Applications reviewed on a rolling basis\./);
   assert.doesNotMatch(html,/href="https:\/\/corelooppress\.com\//);
   assert.doesNotMatch(html,/href="https:\/\/lexiconlabs\.store\//);
   assert.doesNotMatch(html,/src="https:\/\/www\.googletagmanager\.com\/gtag\/js/);
