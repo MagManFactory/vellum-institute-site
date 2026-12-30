@@ -68,15 +68,14 @@ assert.doesNotMatch(publicHtml, /data-brief-robots="gated"/);
 assert.match(publicHtml, /id="issue-rendered"/);
 
 const index = read('newsletter/index.html');
-const subscribersAt = index.indexOf('>Newsletter Subscribers<');
 const archiveAt = index.indexOf('>Archive<');
-assert.ok(subscribersAt > 0 && subscribersAt < archiveAt, 'Newsletter Subscribers sits above Archive');
+assert.ok(archiveAt > 0, 'Archive is visible without JavaScript');
 const archiveChunk = index.slice(index.indexOf('id="public-archive"'), index.indexOf('class="signup-card"'));
-assert.match(archiveChunk, /\/newsletter\/issue-01\//);
-assert.match(archiveChunk, /\/newsletter\/issue-02\//);
-assert.doesNotMatch(archiveChunk, /\/newsletter\/issue-03\//);
-assert.match(index, /id="subscriber-issues"[\s\S]*\/newsletter\/issue-03\//);
-assert.match(index, /October 10, 2026/);
+for (const n of ['05','04','03','02','01']) assert.ok(archiveChunk.includes('/newsletter/issue-'+n+'/'));
+assert.ok(archiveChunk.indexOf('/newsletter/issue-03/') < archiveChunk.indexOf('/newsletter/issue-02/'));
+assert.ok(archiveChunk.indexOf('/newsletter/issue-02/') < archiveChunk.indexOf('/newsletter/issue-01/'));
+assert.doesNotMatch(index, /It goes live publicly on October 10, 2026/);
+assert.doesNotMatch(index, /id="subscriber-issues"/);
 assert.match(index, new RegExp(`action="${SIGNUP_ENDPOINT.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`));
 assert.match(index, /name="source" value="site_newsletter"/);
 assert.match(index, /data-brief-redirect="\/newsletter\/issue-03\/access\/"/);
@@ -88,7 +87,7 @@ const issue = read('newsletter/issue-03/index.html');
 const access = read('newsletter/issue-03/access/index.html');
 const gateAt = issue.indexOf('id="issue-gate"');
 const templateAt = issue.indexOf('<template id="issue-template">');
-const storyAt = issue.indexOf('GEORGETOWN NOW ACCEPTS THE COMMON APPLICATION');
+const storyAt = issue.indexOf('Georgetown opens a second application path');
 const templateEnd = issue.indexOf('</template><!-- /issue-template -->');
 assert.ok(gateAt > 0 && gateAt < templateAt && templateAt < storyAt && storyAt < templateEnd);
 assert.match(issue, /If you are subscribed to The Vellum Brief, you can read this issue now/);
@@ -104,21 +103,12 @@ assert.equal(issue.split('Mailing Address:').length - 1, 1);
 const customer = [
   issue.slice(issue.indexOf('<main'), issue.indexOf('</main>') + 7),
   access.slice(access.indexOf('<main'), access.indexOf('</main>') + 7),
-  index.slice(subscribersAt, index.indexOf('class="signup-card"'))
+  index.slice(archiveAt, index.indexOf('class="signup-card"'))
 ].join('\n');
 assert.doesNotMatch(customer, /—/, 'customer copy should not use em dashes');
 assert.doesNotMatch(customer, /\b(I'm|don't|can't|won't|it's|you're|they're|that's|we'll|isn't|aren't|doesn't|didn't|let's)\b/i);
 
-for (const heading of [
-  'GEORGETOWN NOW ACCEPTS THE COMMON APPLICATION',
-  'AT GEORGETOWN, EARLY SUBMISSION IS ABOUT THE INTERVIEW CLOCK',
-  'PRIOR RESEARCH EXPERIENCE IS A SIGNAL, NOT A SHORTCUT',
-  'HOW TO JUDGE A HIGH-SCHOOL RESEARCH OR MENTORSHIP OFFER',
-  'NOVEMBER EARLY ROUNDS NEED ONE CHECKLIST PER COLLEGE',
-  'DATAWATCH',
-  'WHAT WE ARE WATCHING',
-  'VELLUM INSTITUTE'
-]) {
+for (const heading of ['Georgetown opens a second application path','What makes a research opportunity worthwhile?','One useful conversation this month','Counselor takeaway']) {
   assert.ok(issue.includes(heading), `missing ${heading}`);
 }
 
@@ -143,6 +133,6 @@ const opened = applyIssueAccessHtml(issue, { open: true, publicNow: true });
 assert.doesNotMatch(opened, /<template id="issue-template">/);
 assert.match(opened, /id="issue-gate" hidden/);
 assert.doesNotMatch(opened, /data-brief-robots="gated"/);
-assert.match(opened, /GEORGETOWN NOW ACCEPTS THE COMMON APPLICATION/);
+assert.match(opened, /Georgetown opens a second application path/);
 
 console.log('brief access checks passed');

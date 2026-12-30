@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://velluminstitute.org/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://velluminstitute.org/about/</loc>
@@ -38,19 +38,27 @@
   </url>
   <url>
     <loc>https://velluminstitute.org/newsletter/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://velluminstitute.org/newsletter/issue-01/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://velluminstitute.org/newsletter/issue-02/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://velluminstitute.org/newsletter/issue-03/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://velluminstitute.org/newsletter/issue-04/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://velluminstitute.org/newsletter/issue-05/</loc>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://velluminstitute.org/insights/</loc>
