@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="1200" height="280" role="img" aria-label="Vellum Institute">
+  <g transform="translate(18,20) scale(1.0)">
+    <polygon points="10.00,12.00 28.80,12.00 58.00,88.00 41.00,88.00" fill="#0D2B4E"/>
+    <polygon points="71.20,12.00 90.00,12.00 59.51,86.74 51.00,64.58" fill="#0D2B4E"/>
+  </g>
+  <text x="140" y="90" fill="#0D2B4E" font-family="'Montserrat', 'DM Sans', 'Inter', 'Avenir Next', -apple-system, BlinkMacSystemFont, sans-serif" font-size="54" font-weight="500" letter-spacing="-0.3">Vellum Institute</text>
+</svg>

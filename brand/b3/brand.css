@@ -1,0 +1,5 @@
+/* Vellum Institute B3 identity. Only wordmark typography and mark alignment. */
+.brand .brand-word,.footer-brand-mark{font-family:'Montserrat','DM Sans','Inter','Avenir Next',sans-serif;font-weight:500;letter-spacing:-.005em;}
+.brand .brand-word{color:#0D2B4E;}
+.brand .brand-mark{object-fit:contain;flex-shrink:0;}
+.footer-brand-mark{color:#F6F4EF;}
