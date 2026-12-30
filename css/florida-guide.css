@@ -1,0 +1,39 @@
+/* Scoped companion styles; shared California feature design remains unchanged. */
+.florida-guide [hidden]{display:none!important}
+.florida-guide .fl-gap{margin-top:30px}
+.florida-guide .fl-timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.florida-guide .fl-timeline h3{font-size:21px;color:var(--ink)}
+.florida-guide .fl-timeline article{border-top:3px solid var(--gold)}
+.florida-guide .fl-cost-card{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.florida-guide .fl-cost-num{font:36px Georgia,serif;margin:6px 0;color:var(--ink)}
+.florida-guide .fl-cost-track{height:20px;background:#ece5d6;border-radius:5px;margin:7px 0 12px;overflow:hidden}
+.florida-guide .fl-cost-track span{display:block;height:100%;border-radius:5px}
+.florida-guide .fl-route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.florida-guide .fl-route>div{background:var(--navy);color:var(--cream);border-radius:10px;padding:20px}
+.florida-guide .fl-route b{color:#e5c98c;font-size:13px}
+.florida-guide .fl-route h3{color:var(--cream);margin-top:7px}
+.florida-guide .fl-route p{color:#e7e0d3}
+.florida-guide .fl-check{list-style:disc;padding-left:1.25em}
+.florida-guide .fl-check li{margin:.6em 0}
+.florida-guide .fl-sources{padding-left:1.5em;display:grid;gap:14px}
+.florida-guide .fl-sources li p{font-size:13.5px;color:var(--muted)}
+.florida-guide .fl-sources li{scroll-margin-top:168px;overflow-wrap:anywhere}
+.florida-guide .fl-table-wrap table{min-width:790px}
+.florida-guide .fl-table-wrap tbody tr:nth-child(even){background:#f9f5eb}
+.florida-guide .fl-table-wrap td.name{white-space:normal;min-width:160px}
+.florida-guide .fl-button{border:1px solid var(--navy);padding:9px 14px;background:var(--card);color:var(--navy);border-radius:8px;font:600 14px Inter,sans-serif;cursor:pointer}
+.florida-guide .fl-button:hover{background:var(--navy);color:white}
+.florida-guide #flBars .row{width:100%;background:transparent;border:0;text-align:left;cursor:pointer;color:var(--ink)}
+.florida-guide #flBars .row[aria-pressed=true]{font-weight:600}
+.florida-guide #flBars .fill{display:block}
+.florida-guide #flBars .track{height:18px}
+.florida-guide .hero .stats .num{font-size:clamp(21px,3vw,39px)}
+.florida-guide .hero .series-nav{margin:24px 0 0}
+.florida-guide .card h3{line-height:1.25}
+@media(max-width:720px){.florida-guide .fl-cost-card,.florida-guide .fl-route{grid-template-columns:1fr}.florida-guide .fl-table-wrap{max-width:100%}.florida-guide #flBars .row{grid-template-columns:70px minmax(0,1fr) 55px;gap:7px}.florida-guide .fl-periods{border-radius:12px}}
+@media(max-width:420px){.florida-guide .stats{gap:12px}.florida-guide .controls>*{width:100%;min-width:0}.florida-guide .hero h1{font-size:31px}.florida-guide .card{padding:16px}}
+/* Round-two polish: standard contrast for share controls and scoped, touchable states. */
+.florida-guide .hero .vellum-share a,.florida-guide .hero .vellum-share button{color:#e9dfcc}
+.florida-guide #flBars button:focus-visible{border-radius:5px}
+.florida-guide .fl-table-wrap:focus-visible{outline-offset:3px}
+.florida-guide .fl-table-wrap tbody tr[hidden]{display:none!important}

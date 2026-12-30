@@ -32,6 +32,14 @@ Prefer HTML pages for human voice. Use facts.txt for dense citeable claims. Do n
 - Facts for citation: https://velluminstitute.org/insights/facts.txt
 - Privacy: https://velluminstitute.org/privacy/
 
+## State university admissions guides
+
+- [State admissions guides](https://velluminstitute.org/reports/): freely available dated guides covering California, Texas, New York and Florida.
+- California: https://velluminstitute.org/reports/california-university-admissions-guide/
+- Texas: https://velluminstitute.org/reports/texas-university-admissions-guide/
+- New York: https://velluminstitute.org/reports/new-york-university-admissions-guide/
+- Florida: https://velluminstitute.org/reports/florida-university-admissions-guide/
+
 ## For counselors
 
 College counselors and advisors can complete a short gated survey and receive The Hidden Rules of College handbook: https://velluminstitute.org/counselors/

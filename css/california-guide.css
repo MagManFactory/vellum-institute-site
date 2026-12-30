@@ -2,3 +2,51 @@
 .california-feature{margin-top:var(--nav-h,82px)}.california-feature nav.sec{top:var(--nav-h,82px);z-index:100}.california-feature section[id]{scroll-margin-top:150px}.california-feature .hero .vellum-share{color:#d9d3c6;margin-top:18px}.california-feature .hero .vellum-share a:hover,.california-feature .hero .vellum-share button:hover{color:#fff;background:rgba(255,255,255,.09)}#siteNav{background:#F6F1E6}.california-feature .hero{padding-top:48px}.california-feature .states a{display:block}.california-feature .states a:focus-visible{outline:2px solid #765815}
 /* Keep the feature title legible against its dark hero. */
 .california-feature .hero h1{color:#f7f3eb}
+
+/* Dec 29 visual refresh: tighter hero, accessible context disclosure, better compact controls. */
+.california-feature.ca-polish .hero{padding:clamp(28px,4.5vw,48px) 0 clamp(32px,5vw,52px)}
+.california-feature.ca-polish .all-state-guides{position:relative;z-index:1;color:#e5c88f;font-size:13px;display:block;width:max-content;margin:0 0 14px;text-decoration:none;border-bottom:1px solid #d5ad63}
+.california-feature.ca-polish .state-symbol{margin-bottom:9px}
+.california-feature.ca-polish .hero .scope-short{margin:12px 0 0;max-width:74ch;line-height:1.55;font-size:14px}
+.california-feature.ca-polish .hero .stats{margin-top:24px;gap:16px}
+.california-feature.ca-polish .hero .stat{min-width:0}
+.california-feature.ca-polish .hero .stat .num{font-size:clamp(24px,3.15vw,42px);line-height:1.05;letter-spacing:-.035em}
+.california-feature.ca-polish .hero .stat .lbl{font-size:clamp(12px,1.2vw,14px);line-height:1.45}
+.california-feature.ca-polish .hero .scope-detail{margin-top:22px;max-width:840px;color:#d9d3c6;border-top:1px solid #f0e7d136;padding-top:11px;font-size:14px}
+.california-feature.ca-polish .hero .scope-detail summary{cursor:pointer;color:#f0dcab;font-weight:600}
+.california-feature.ca-polish .hero .scope-detail .scope{margin:10px 0}
+.california-feature.ca-polish section[id] .wrap{max-width:1120px}
+.california-feature.ca-polish section[id] h2{margin-bottom:18px;line-height:1.12;text-wrap:balance}
+.california-feature.ca-polish .intro{line-height:1.65}
+.california-feature.ca-polish .card{box-shadow:0 8px 24px #1a233208;min-width:0}
+.california-feature.ca-polish .controls{padding:12px;background:#f1ebdf;border-radius:10px;gap:8px}
+.california-feature.ca-polish .controls>*{min-height:42px}
+.california-feature.ca-polish .tbl{scrollbar-color:#b08a3c #f1ebdf}
+.california-feature.ca-polish .tbl table td,.california-feature.ca-polish .tbl table th{vertical-align:top}
+.california-feature.ca-polish .tbl table th{background:#f1ebdf}
+.california-feature.ca-polish .states a{color:#27415b;text-decoration:none;font-weight:650}
+.california-feature.ca-polish .states a:hover{border-color:#b88a36}
+.california-feature.ca-polish #pvStatus{position:sticky;left:0;padding:10px 12px;color:#475467;font-size:13px;margin:0}
+@media(max-width:560px){.california-feature.ca-polish .hero .wrap{padding-inline:20px}.california-feature.ca-polish .hero .stats{gap:12px;margin-top:18px}.california-feature.ca-polish .hero h1{font-size:clamp(28px,8.3vw,36px);line-height:1.06}.california-feature.ca-polish .hero .lede{font-size:16px}.california-feature.ca-polish .hero .vellum-share{margin-top:12px}.california-feature.ca-polish .hero .scope-short{font-size:13px}.california-feature.ca-polish .hero .stat .lbl{font-size:12px}.california-feature.ca-polish .card{padding:16px}.california-feature.ca-polish .controls{padding:9px}.california-feature.ca-polish section[id] h2{font-size:clamp(24px,7vw,32px);line-height:1.15}.california-feature.ca-polish .all-state-guides{margin-bottom:10px}}
+
+.california-feature.ca-polish header.hero{padding:clamp(26px,3.6vw,42px) 0 clamp(30px,4vw,44px)}
+.california-feature.ca-polish .hero-series{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.california-feature.ca-polish .hero-series .state-symbol{margin:0;flex:0 0 42px;width:42px;height:42px;font-size:21px}
+.california-feature.ca-polish .hero-series .all-state-guides{margin:0}
+.california-feature.ca-polish .hero h1{max-width:1060px;line-height:1.08}
+.california-feature.ca-polish .hero .stats{margin-top:20px}
+@media(max-width:560px){.california-feature.ca-polish .hero-series{gap:12px;margin-bottom:12px}.california-feature.ca-polish .hero-series .state-symbol{flex-basis:36px;width:36px;height:36px;font-size:18px}.california-feature.ca-polish header.hero{padding-top:26px}.california-feature.ca-polish .hero h1{line-height:1.08}.california-feature.ca-polish .hero .stats{margin-top:16px}}
+
+/* Only the interactive California private-college comparison uses phone cards. No-JS tables stay intact. */
+.california-feature.ca-polish #pvSort{display:none}
+@media(max-width:700px){
+.california-feature.ca-polish #pvSort{display:block}
+.california-feature.ca-polish #pvTable{display:block;width:100%;min-width:0}
+.california-feature.ca-polish #pvTable thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.california-feature.ca-polish #pvTable tbody{display:grid;gap:10px;padding:10px}
+.california-feature.ca-polish #pvTable tr{display:block;border:1px solid var(--line);border-radius:9px;background:#fffdf8;overflow:hidden}
+.california-feature.ca-polish #pvTable td{display:block;min-width:0;width:100%;white-space:normal;overflow-wrap:anywhere;border:0;padding:10px 12px;line-height:1.48}
+.california-feature.ca-polish #pvTable td+td{border-top:1px solid var(--line)}
+.california-feature.ca-polish #pvTable td.name{font-size:19px;font-weight:600;color:#1a2332;background:#f1ebdf}
+.california-feature.ca-polish #pvTable td[data-label]:before{content:attr(data-label);display:block;font:650 11px/1.35 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#765815;margin-bottom:5px}
+}
