@@ -50,3 +50,6 @@
 .california-feature.ca-polish #pvTable td.name{font-size:19px;font-weight:600;color:#1a2332;background:#f1ebdf}
 .california-feature.ca-polish #pvTable td[data-label]:before{content:attr(data-label);display:block;font:650 11px/1.35 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#765815;margin-bottom:5px}
 }
+
+/* Consistent report reading column: introductory prose aligns with the sections and lists below. */
+.california-feature main .intro{max-width:none;width:100%;margin-bottom:16px}
