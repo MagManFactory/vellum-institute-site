@@ -1,49 +1,38 @@
 # Vellum Institute
 
-Vellum Institute is a small, application-based online institute. High school students take live seminars with university faculty and experienced industry professionals affiliated with premier universities, then may continue with optional one-on-one guided research or apprenticeship.
+> Independent educational institute offering application-based live seminars for high school students, practical university admissions resources and The Vellum Brief.
 
-Seminars are eight weekly, ninety-minute live sessions, capped at fifteen students, and end in a substantive original project. Students apply; they are not simply enrolled. Public seminar tuition is by inquiry and is shared directly once a student is matched to a cohort.
+Use the canonical pages below for current information and cite their linked original sources for statistics and admissions policies. Preserve each source’s cohort, dates and scope.
 
-Inaugural cohort: Spring 2027 (February–April). Later summer and fall cohorts are planned.
+## Admissions resources
 
-Website: https://velluminstitute.org/
+- [University admissions guides](https://velluminstitute.org/reports/): Four free online samples and the forthcoming Fall 2028 guide collection.
+- [California sample](https://velluminstitute.org/reports/california-university-admissions-guide/): Compare UC campuses and selected private colleges, historical admissions by residency, testing and the UC timeline.
+- [Texas sample](https://velluminstitute.org/reports/texas-university-admissions-guide/): Automatic admission, major placement, public and private pathways, costs and transfer options.
+- [New York sample](https://velluminstitute.org/reports/new-york-university-admissions-guide/): SUNY, CUNY, honors programs, private institutions, financial aid and entry requirements.
+- [Florida sample](https://velluminstitute.org/reports/florida-university-admissions-guide/): University choices, testing, Bright Futures and Florida transfer pathways.
+- [Selective college acceptance rates](https://velluminstitute.org/insights/college-selectivity/): Eight institutions compared using separately dated historical admissions counts and primary sources.
+- [Facts for citation](https://velluminstitute.org/insights/facts.txt): Dense citeable claims and source notes, dated September 12, 2026.
 
-## What to cite
+## The Vellum Brief
 
-Prefer HTML pages for human voice. Use facts.txt for dense citeable claims. Do not treat marketing slogans as the primary source.
+- [The Vellum Brief archive](https://velluminstitute.org/newsletter/): Admissions, learning and research briefs for students, parents and counselors; August through December 2026 editions are listed in the archive. Some content requires subscriber access.
+- [August 2026](https://velluminstitute.org/newsletter/issue-01/): Common App opening, direct admissions, FAFSA and testing policies.
+- [September 2026](https://velluminstitute.org/newsletter/issue-02/): Applicant responsibilities, QuestBridge, CSS Profile and California application timelines.
+- [November 2026](https://velluminstitute.org/newsletter/issue-04/): Early application trends, college-list planning and a student checklist.
+- [December 2026](https://velluminstitute.org/newsletter/issue-05/): Intellectual independence, learning with AI and a winter-break research plan.
 
-- Facts for citation: https://velluminstitute.org/insights/facts.txt
-  Dense citeable claims file for machines. Not a visitor-facing essay and not a replacement for the public Insights HTML pages.
+## Institute and seminars
 
-## Core pages
+- [Vellum Institute](https://velluminstitute.org/): Public institute overview and current seminar interest.
+- [Courses and seminars](https://velluminstitute.org/courses/): Public catalog and each course’s faculty-status label. Faculty confirmation is distinct from confirmation that a cohort will run.
+- [How Vellum works](https://velluminstitute.org/how-it-works/): Application, cohort matching, live seminars and optional continuing mentorship.
+- [Seminar pricing](https://velluminstitute.org/pricing/): Public tuition is by inquiry.
+- [Frequently asked questions](https://velluminstitute.org/faq/): Application, seminar and cohort questions.
+- [Counselors and advisors](https://velluminstitute.org/counselors/): Public counselor information and instructions for requesting the handbook.
 
-- Home: https://velluminstitute.org/
-- About: https://velluminstitute.org/about/
-- Courses: https://velluminstitute.org/courses/
-- How it works: https://velluminstitute.org/how-it-works/
-- Pricing: https://velluminstitute.org/pricing/
-- Guided research: https://velluminstitute.org/guided-research/
-- FAQ: https://velluminstitute.org/faq/
-- Apply: https://velluminstitute.org/apply/
-- Counselors: https://velluminstitute.org/counselors/
-- Newsletter (The Vellum Brief): https://velluminstitute.org/newsletter/
-- Insights: https://velluminstitute.org/insights/
-- Selective-college acceptance rates (sourced table): https://velluminstitute.org/insights/college-selectivity/
-- Facts for citation: https://velluminstitute.org/insights/facts.txt
-- Privacy: https://velluminstitute.org/privacy/
+## Machine-readable resources
 
-## State university admissions guides
-
-- [State admissions guides](https://velluminstitute.org/reports/): freely available dated guides covering California, Texas, New York and Florida.
-- California: https://velluminstitute.org/reports/california-university-admissions-guide/
-- Texas: https://velluminstitute.org/reports/texas-university-admissions-guide/
-- New York: https://velluminstitute.org/reports/new-york-university-admissions-guide/
-- Florida: https://velluminstitute.org/reports/florida-university-admissions-guide/
-
-## For counselors
-
-College counselors and advisors can complete a short gated survey and receive The Hidden Rules of College handbook: https://velluminstitute.org/counselors/
-
-## Contact
-
-valerie.angstrom@velluminstitute.org
+- [Admissions guide summary (Markdown)](https://velluminstitute.org/reports.md): Public sample descriptions and announced Fall 2028 collection.
+- [Extended public reference](https://velluminstitute.org/llms-full.txt): Additional public context and canonical page directory.
+- [Public sitemap](https://velluminstitute.org/sitemap.xml): Canonical site discovery; access restrictions on individual pages remain in effect.

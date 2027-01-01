@@ -1,6 +1,7 @@
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildMachineDiscovery } from './build-machine-discovery.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const HEAD_VERIFICATION = readFileSync(join(root, 'includes/head-verification.html'), 'utf8').trim();
@@ -542,3 +543,6 @@ ${footer()}
 
 writeFileSync(join(root, 'scripts/seo-content.json'), JSON.stringify({ courses: COURSES, faqs: FAQS }, null, 2) + '\n');
 console.log('wrote scripts/seo-content.json');
+
+// Refresh machine discovery after generated public pages change.
+buildMachineDiscovery();

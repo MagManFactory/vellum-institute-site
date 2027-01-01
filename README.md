@@ -16,7 +16,9 @@ Public pricing on the homepage stays **By inquiry**. Dollar figures live only on
 | `/faq/` | yes | Q&A in the initial HTML plus FAQPage JSON-LD. |
 | `/apply/` | yes | Inquiry form (same endpoint as the homepage). |
 | `/counselors/` | yes | Explains the counselor survey gate. Does not embed the questionnaire. |
-| `/llms.txt` | yes | Plain-text institute summary for crawlers and LLM agents. |
+| `/llms.txt` | yes | Concise public resource index for crawlers and LLM agents. |
+| `/llms-full.txt` | yes | Extended public context and canonical resource directory. |
+| `/reports.md` | yes | Markdown summary of the public admissions guide directory. |
 | `/insights/facts.txt` | yes | Expanded machine-readable citation pack. Content-Type text/plain. |
 | `/offer/` | no | Gated tuition configurator + Spring 2027 full application. Not in primary nav or the sitemap. |
 | `/offer/unlock.html` | no | Password form for `/offer/`. |
@@ -91,6 +93,11 @@ A plain static server (`python3 -m http.server`) can show the HTML, but it will 
 ```bash
 node scripts/test-offer-pricing.mjs
 node scripts/test-seo-phase1.mjs
+node scripts/test-machine-discovery.mjs
 ```
 
 The same script also checks that `/offer/` has no invoice option or notes field, and that application payloads keep `source: 'full-application'` with pricing written into `notes`.
+
+## Machine-discovery maintenance
+
+Run `node scripts/build-machine-discovery.mjs` after changes to the public guides, Brief or sitemap. It runs automatically after the SEO page generator and uses an explicitly reviewed public route manifest, not a folder scan. Update summaries against the canonical HTML and review new public routes before adding them; noindex, subscriber-gated and private routes stay outside machine discovery.

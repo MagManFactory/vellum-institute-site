@@ -1,0 +1,75 @@
+# Vellum Institute
+
+> Independent educational institute offering application-based live seminars for high school students, practical university admissions resources and The Vellum Brief.
+
+Use the canonical pages below for current information and cite their linked original sources for statistics and admissions policies. Preserve each source’s cohort, dates and scope.
+
+## Admissions guides
+
+Four free online samples help students, families and counselors explore university options, admission routes, costs, testing and timelines. Historical counts and published admissions-policy dates are identified in each source page. They are samples, not the forthcoming full digital guides.
+
+- [California sample](https://velluminstitute.org/reports/california-university-admissions-guide/): Compare UC campuses and selected private colleges, historical admissions by residency, testing and the UC timeline.
+- [Texas sample](https://velluminstitute.org/reports/texas-university-admissions-guide/): Automatic admission, major placement, public and private pathways, costs and transfer options.
+- [New York sample](https://velluminstitute.org/reports/new-york-university-admissions-guide/): SUNY, CUNY, honors programs, private institutions, financial aid and entry requirements.
+- [Florida sample](https://velluminstitute.org/reports/florida-university-admissions-guide/): University choices, testing, Bright Futures and Florida transfer pathways.
+
+## Coming soon: Fall 2028 admissions guides
+
+Designed for the high school class of 2028, applying in 2027–28 for Fall 2028 university entry. The public directory announces 19 guides: 15 state guides and four national or international guides.
+
+- State guides: Arizona, California, Florida, Georgia, Illinois, Indiana, Massachusetts, Michigan, New Jersey, New York, North Carolina, Ohio, Pennsylvania, Texas and Virginia.
+- National and international guides: Ivy League Admissions Guide; Beyond the Ivy League; International Students: U.S. Universities; International Students: Ivy League and Beyond.
+
+The announced digital editions include free updates through the Fall 2028 admissions cycle. International guides will be available in English and Chinese. The collection is forthcoming; check the canonical directory for release information.
+
+The public directory provides a release-notification form. The full forthcoming editions are not included here.
+
+## Vellum Institute seminars
+
+Public seminars are application-based, eight weekly 90-minute live sessions with a maximum of fifteen students and a substantive original project. A course runs only when there is a professor in place and the published minimum of eight students is met. Public tuition is by inquiry. After a completed seminar, optional supervised guided research or apprenticeship can continue with the same professor. The inaugural cohort is planned for spring 2027; later cohorts depend on demand. See the current catalog, pricing and FAQ pages for published details.
+
+## Evidence and interpretation
+
+The selective-college acceptance-rate analysis labels its historical cohorts and source retrieval dates. It does not supply individual admission probabilities. State samples distinguish historical statistics and the published reference admissions cycle from future policies. Consult the original institutional sources linked in the relevant sample before applying a deadline or requirement to another cycle.
+
+## The Vellum Brief
+
+The archive lists issues from August through December 2026. The August and September issues address admissions changes; November covers list-building and early application trends; December emphasizes learning with AI, intellectual independence and research questions. Subscriber-access material is not reproduced or linked directly in this machine-readable edition.
+
+## Canonical public directory
+
+### Admissions resources
+
+- [University admissions guides](https://velluminstitute.org/reports/): Four free online samples and the forthcoming Fall 2028 guide collection.
+- [California sample](https://velluminstitute.org/reports/california-university-admissions-guide/): Compare UC campuses and selected private colleges, historical admissions by residency, testing and the UC timeline.
+- [Texas sample](https://velluminstitute.org/reports/texas-university-admissions-guide/): Automatic admission, major placement, public and private pathways, costs and transfer options.
+- [New York sample](https://velluminstitute.org/reports/new-york-university-admissions-guide/): SUNY, CUNY, honors programs, private institutions, financial aid and entry requirements.
+- [Florida sample](https://velluminstitute.org/reports/florida-university-admissions-guide/): University choices, testing, Bright Futures and Florida transfer pathways.
+- [Selective college acceptance rates](https://velluminstitute.org/insights/college-selectivity/): Eight institutions compared using separately dated historical admissions counts and primary sources.
+- [Insights](https://velluminstitute.org/insights/): Vellum Institute research and admissions analysis.
+- [Facts for citation](https://velluminstitute.org/insights/facts.txt): Dense citeable claims and source notes, dated September 12, 2026.
+
+### The Vellum Brief
+
+- [The Vellum Brief archive](https://velluminstitute.org/newsletter/): Admissions, learning and research briefs for students, parents and counselors; August through December 2026 editions are listed in the archive. Some content requires subscriber access.
+- [August 2026](https://velluminstitute.org/newsletter/issue-01/): Common App opening, direct admissions, FAFSA and testing policies.
+- [September 2026](https://velluminstitute.org/newsletter/issue-02/): Applicant responsibilities, QuestBridge, CSS Profile and California application timelines.
+- [November 2026](https://velluminstitute.org/newsletter/issue-04/): Early application trends, college-list planning and a student checklist.
+- [December 2026](https://velluminstitute.org/newsletter/issue-05/): Intellectual independence, learning with AI and a winter-break research plan.
+
+### Institute and seminars
+
+- [Vellum Institute](https://velluminstitute.org/): Public institute overview and current seminar interest.
+- [About Vellum](https://velluminstitute.org/about/): Educational approach and institute background.
+- [Courses and seminars](https://velluminstitute.org/courses/): Public catalog and each course’s faculty-status label. Faculty confirmation is distinct from confirmation that a cohort will run.
+- [How Vellum works](https://velluminstitute.org/how-it-works/): Application, cohort matching, live seminars and optional continuing mentorship.
+- [Guided research and apprenticeship](https://velluminstitute.org/guided-research/): Optional supervised continuation after a completed Vellum seminar.
+- [Seminar pricing](https://velluminstitute.org/pricing/): Public tuition is by inquiry.
+- [Frequently asked questions](https://velluminstitute.org/faq/): Application, seminar and cohort questions.
+- [Express interest](https://velluminstitute.org/apply/): Public inquiry information. No payment at the interest stage.
+- [Counselors and advisors](https://velluminstitute.org/counselors/): Public counselor information and instructions for requesting the handbook.
+- [Privacy notice](https://velluminstitute.org/privacy/): Public privacy information.
+
+## Additional reference
+
+- [Admissions guide summary (Markdown)](https://velluminstitute.org/reports.md)

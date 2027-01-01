@@ -10,6 +10,13 @@
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+/reports.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://velluminstitute.org/reports/>; rel="canonical"
+
 /insights/facts.txt
   Content-Type: text/plain; charset=utf-8
 
